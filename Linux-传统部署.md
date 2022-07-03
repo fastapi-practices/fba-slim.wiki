@@ -61,7 +61,7 @@ systemctl enable redis
 
 ## 6. 安装 Gunicorn
 ```shell
-pip install gunicorn uvloop httptools
+pip install gunicorn
 ```
 
 编写 gunicorn 脚本(项目 app 路径下):
